@@ -9,6 +9,7 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    target-branch: develop
     labels:
       - "dependabot :robot:"
     schedule:
