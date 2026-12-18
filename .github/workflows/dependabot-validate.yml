@@ -2,7 +2,7 @@ name: Dependabot Validate Config
 
 on:
   push:
-    branches: [master, develop]
+    branches: [master]
     paths:
       - '.github/dependabot.yml'
       - '.github/workflows/dependabot-validate.yml'
